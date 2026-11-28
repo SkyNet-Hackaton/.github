@@ -4,7 +4,7 @@
 
 **Голосовой AI-агент для первичного приёма и маршрутизации обращений абонентов**
 
-Команда **Olsia** · Хакатон **SkyNet Signal** · 2026
+Команда **[Corpus.net](https://Corpus.net)** · Хакатон **SkyNet Signal** · 2026
 
 ![Python](https://img.shields.io/badge/Python-Core-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
@@ -74,6 +74,6 @@ Core Module управляет состоянием звонков, конечн
 
 <div align="center">
 
-**Olsia Team** · SkyNet Signal 2026
+**[Corpus.net](https://Corpus.net)** · SkyNet Signal 2026
 
 </div>
