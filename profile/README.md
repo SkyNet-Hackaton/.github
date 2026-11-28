@@ -52,6 +52,7 @@ Core Module управляет состоянием звонков, конечн
 | [Voice](https://github.com/SkyNet-Hackaton/Voice) | Голосовой интерфейс и взаимодействие с абонентом |
 | [AI](https://github.com/SkyNet-Hackaton/AI) | Анализ реплик и извлечение структурированной информации |
 | [CRM](https://github.com/SkyNet-Hackaton/CRM) | Интерфейс работы специалиста с обращениями |
+| [Integration](https://github.com/SkyNet-Hackaton/Integration) | Сквозной запуск, QA-отчёты и панель локального RAG |
 
 ## Запуск
 
